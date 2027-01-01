@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+data/*
+!data/README.md
+results/**/*.rds
+.DS_Store

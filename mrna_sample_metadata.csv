@@ -1,0 +1,7 @@
+sample,GEO_ID,tissue,genotype,replicate,assay
+col0_leaf1,GSM2599103,leaf,WT,1,mRNAseq
+col0_leaf2,GSM2599104,leaf,WT,2,mRNAseq
+col0_fb1,GSM2599105,floral_bud,WT,1,mRNAseq
+col0_fb2,GSM2599106,floral_bud,WT,2,mRNAseq
+d234_fb1,GSM2599107,floral_bud,dcl234,1,mRNAseq
+d234_fb2,GSM2599108,floral_bud,dcl234,2,mRNAseq
